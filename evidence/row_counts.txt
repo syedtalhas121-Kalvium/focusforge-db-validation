@@ -1,0 +1,7 @@
+ table_name | rows 
+------------+------
+ projects   |    2
+ tasks      |    2
+ users      |    2
+(3 rows)
+

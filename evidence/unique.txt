@@ -1,0 +1,2 @@
+ERROR:  duplicate key value violates unique constraint "users_email_key"
+DETAIL:  Key (email)=(alice@email.com) already exists.

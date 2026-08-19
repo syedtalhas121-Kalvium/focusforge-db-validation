@@ -1,0 +1,2 @@
+ERROR:  new row for relation "tasks" violates check constraint "tasks_priority_check"
+DETAIL:  Failing row contains (4, Testing Task, 10, 1).
